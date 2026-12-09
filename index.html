@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>BUDŌ 葡萄 — Japanese Winery in the Hills of Tuscany, Directed by Hikaru</title>
+  <meta name="description" content="BUDŌ (葡萄) is a minimalist Japanese winery nestled in the Tuscan hills, directed by winemaker Hikaru. Discover small-batch vintages and stay overnight for Tomodachi Nights." />
+
+  <!-- Editorial & Japanese Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Washi Paper Grain Overlay -->
+  <div class="washi-grain" aria-hidden="true"></div>
+
+  <!-- Minimal Architectural Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand-mark" aria-label="Budō Winery Home">
+        <span class="brand-kanji" lang="ja">葡萄</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-latin">BUDŌ</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#philosophy" class="nav-link">Philosophy</a>
+        <a href="#hikaru" class="nav-link">Hikaru</a>
+        <a href="#vintages" class="nav-link">Vintages</a>
+        <a href="#tomodachi-nights" class="nav-link">Tomodachi Nights</a>
+        <a href="#visit" class="nav-link">Visit</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn-text-underline" data-open-modal="tasting" type="button">
+          Reserve
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav-inner">
+      <p class="mobile-nav-kanji" lang="ja">葡萄 — トスカーナ</p>
+      <nav aria-label="Mobile Primary">
+        <a href="#philosophy" class="mobile-link">Philosophy</a>
+        <a href="#hikaru" class="mobile-link">Hikaru</a>
+        <a href="#vintages" class="mobile-link">Vintages</a>
+        <a href="#tomodachi-nights" class="mobile-link">Tomodachi Nights</a>
+        <a href="#visit" class="mobile-link">Visit &amp; Stay</a>
+      </nav>
+      <button class="btn-minimal btn-minimal--dark" data-open-modal="stay" type="button">
+        Request a Reservation
+      </button>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-media">
+        <img
+          src="assets/images/hero-vineyard.jpg"
+          alt="Budō minimalist Japanese stone and hinoki wood winery pavilion overlooking misty Tuscan vineyard hills at sunrise"
+          class="hero-img"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <!-- Vertical Japanese Poetic Accent -->
+      <aside class="vertical-jp hero-vertical" lang="ja" aria-hidden="true">
+        葡萄・トスカーナの静かな丘
+      </aside>
+
+      <div class="hero-content container">
+        <div class="hero-eyebrow reveal">
+          <span>VAL D’ORCIA, TUSCANY</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span>DIRECTED BY HIKARU</span>
+        </div>
+
+        <h1 class="hero-title reveal" style="--delay: 120ms">
+          <span class="hero-title-kanji" lang="ja">葡萄</span>
+          <span class="hero-title-main">Budō</span>
+        </h1>
+
+        <p class="hero-subtitle reveal" style="--delay: 240ms">
+          <em>Budō</em> — Japanese for grape. A quiet winery where Japanese stillness meets the limestone hills of Tuscany.
+        </p>
+
+        <div class="hero-actions reveal" style="--delay: 340ms">
+          <a href="#vintages" class="btn-minimal btn-minimal--light">Explore the Vintages</a>
+          <a href="#tomodachi-nights" class="btn-ghost-light">Tomodachi Nights</a>
+        </div>
+      </div>
+
+      <div class="hero-footer container">
+        <div class="hero-coords">43°04′N · 11°37′E</div>
+        <a href="#philosophy" class="scroll-cue" aria-label="Scroll to Philosophy">
+          <span class="scroll-cue-label">Scroll</span>
+          <span class="scroll-cue-line" aria-hidden="true"></span>
+        </a>
+        <div class="hero-harvest">EST. VAL D’ORCIA · SMALL BATCH</div>
+      </div>
+    </section>
+
+    <!-- PHILOSOPHY SECTION (MA / SPACE / CRAFT) -->
+    <section class="section section--washi" id="philosophy">
+      <div class="container">
+        <div class="section-grid-intro">
+          <div class="section-meta reveal">
+            <span class="section-index">01</span>
+            <span class="section-label">Philosophy</span>
+            <span class="section-kanji" lang="ja">間と土</span>
+          </div>
+
+          <div class="section-lead reveal" style="--delay: 100ms">
+            <h2 class="display-heading">
+              Wine shaped by <em>silence</em>, mist, and patient hands.
+            </h2>
+            <p class="lead-copy">
+              Named simply <strong>Budō</strong> (葡萄)—the Japanese word for grape—our estate strips winemaking back to its purest dialogue between soil, season, and restraint. Rather than imposing a signature on the vineyard, we listen to what the Tuscan clay whispers each autumn.
+            </p>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-header">
+              <span class="pillar-kanji" lang="ja">間</span>
+              <span class="pillar-romaji">MA · NEGATIVE SPACE</span>
+            </div>
+            <h3 class="pillar-title">Space to Breathe</h3>
+            <p class="pillar-copy">
+              Low-density hillside vines and unhurried amphora aging leave room for clarity—wines of tension, translucence, and quiet length rather than excess weight.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal" style="--delay: 120ms">
+            <div class="pillar-header">
+              <span class="pillar-kanji" lang="ja">土</span>
+              <span class="pillar-romaji">TSUCHI · LIVING EARTH</span>
+            </div>
+            <h3 class="pillar-title">Tuscan Limestone</h3>
+            <p class="pillar-copy">
+              Farmed by hand without synthetic intervention across mineral-rich galestro slopes, allowing native yeasts and wild fennel breezes to speak freely in the glass.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal" style="--delay: 240ms">
+            <div class="pillar-header">
+              <span class="pillar-kanji" lang="ja">旬</span>
+              <span class="pillar-romaji">SHUN · SEASONALITY</span>
+            </div>
+            <h3 class="pillar-title">One Harvest, Once</h3>
+            <p class="pillar-copy">
+              Each vintage is harvested at dawn in small crates and bottled unfiltered. No two autumns repeat; every bottle is a quiet portrait of a single year.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIKARU SECTION (THE DIRECTOR & WINEMAKER) -->
+    <section class="section section--stone" id="hikaru">
+      <div class="container">
+        <div class="hikaru-layout">
+          <div class="hikaru-media reveal">
+            <figure class="editorial-frame">
+              <img
+                src="assets/images/hikaru-winemaker.jpg"
+                alt="Hikaru, Japanese director and winemaker of Budō, inspecting freshly harvested purple grapes inside the Tuscan stone cellar"
+                loading="lazy"
+              />
+              <figcaption class="frame-caption">
+                <span>Hikaru in the limestone cellar, late September harvest</span>
+                <span lang="ja">光・醸造責任者</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="hikaru-content">
+            <div class="section-meta reveal">
+              <span class="section-index">02</span>
+              <span class="section-label">Director &amp; Winemaker</span>
+              <span class="section-kanji" lang="ja">光</span>
+            </div>
+
+            <h2 class="display-heading reveal" style="--delay: 80ms">
+              Directed by <em>Hikaru</em>.
+            </h2>
+
+            <div class="hikaru-bio reveal" style="--delay: 160ms">
+              <p>
+                Trained among the misty vineyards of Yamanashi before spending a decade walking the ancient hillsides of central Italy, Hikaru founded Budō with a singular intuition: Japanese sensitivity to texture and stillness belongs naturally beside Tuscan sun and stone.
+              </p>
+              <p>
+                In the cellar, Hikaru favors gentle whole-cluster infusions, terracotta amphorae from Impruneta, and neutral oak—treating every grape with the reverence of a tea master preparing a single bowl.
+              </p>
+            </div>
+
+            <blockquote class="hikaru-quote reveal" style="--delay: 240ms">
+              <p>
+                “A great bottle of wine should feel like an evening with an old friend—nothing forced, nothing loud, only warmth that lingers long after the glass is empty.”
+              </p>
+              <footer>
+                <span class="hanko-seal" aria-hidden="true" lang="ja">葡萄</span>
+                <div class="quote-attrib">
+                  <strong>Hikaru</strong>
+                  <span>Founder &amp; Director, Budō Winery</span>
+                </div>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VINTAGES / WINES SECTION -->
+    <section class="section section--washi" id="vintages">
+      <div class="container">
+        <div class="vintages-header">
+          <div class="section-meta reveal">
+            <span class="section-index">03</span>
+            <span class="section-label">The Cellar</span>
+            <span class="section-kanji" lang="ja">醸造</span>
+          </div>
+          <div class="vintages-intro reveal" style="--delay: 100ms">
+            <h2 class="display-heading">Small-Batch <em>Vintages</em></h2>
+            <p class="lead-copy">
+              Four quiet expressions bottled in limited runs. Select a wine below to inspect Hikaru’s cellar notes and sensory profile.
+            </p>
+          </div>
+        </div>
+
+        <div class="vintages-showcase">
+          <!-- Left: Editorial Bottle Still Life -->
+          <div class="vintages-visual reveal">
+            <div class="bottle-stage">
+              <img
+                src="assets/images/wine-stilllife.jpg"
+                alt="Minimalist Budō wine bottles with handmade washi paper labels beside a crystal glass of ruby wine on travertine stone"
+                loading="lazy"
+              />
+              <div class="bottle-overlay-tag" id="wineVisualTag">
+                <span class="tag-jp" lang="ja" id="wineTagKanji">葡萄</span>
+                <span class="tag-en" id="wineTagName">Budō Rosso · 2022</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Minimalist Vintage Ledger -->
+          <div class="vintages-ledger reveal" style="--delay: 140ms">
+            <div class="wine-selector" role="tablist" aria-label="Select a Budō vintage">
+              <button class="wine-tab is-active" role="tab" aria-selected="true" data-wine="budo" type="button">
+                <span class="wine-tab-num">01</span>
+                <span class="wine-tab-title">Budō Rosso</span>
+                <span class="wine-tab-kanji" lang="ja">葡萄</span>
+                <span class="wine-tab-year">2022</span>
+              </button>
+
+              <button class="wine-tab" role="tab" aria-selected="false" data-wine="kiri" type="button">
+                <span class="wine-tab-num">02</span>
+                <span class="wine-tab-title">Kiri Bianco</span>
+                <span class="wine-tab-kanji" lang="ja">霧</span>
+                <span class="wine-tab-year">2024</span>
+              </button>
+
+              <button class="wine-tab" role="tab" aria-selected="false" data-wine="akane" type="button">
+                <span class="wine-tab-num">03</span>
+                <span class="wine-tab-title">Akane Rosato</span>
+                <span class="wine-tab-kanji" lang="ja">茜</span>
+                <span class="wine-tab-year">2024</span>
+              </button>
+
+              <button class="wine-tab" role="tab" aria-selected="false" data-wine="yoi" type="button">
+                <span class="wine-tab-num">04</span>
+                <span class="wine-tab-title">Yoi Amphora</span>
+                <span class="wine-tab-kanji" lang="ja">宵</span>
+                <span class="wine-tab-year">2021</span>
+              </button>
+            </div>
+
+            <!-- Dynamic Tasting Sheet -->
+            <div class="tasting-sheet" id="tastingSheet" aria-live="polite">
+              <div class="tasting-head">
+                <div>
+                  <p class="tasting-varietal" id="wineVarietal">100% Sangiovese · Single Hillside Parcel</p>
+                  <h3 class="tasting-name" id="wineName">Budō Rosso <span lang="ja" id="wineKanjiInline">葡萄</span></h3>
+                </div>
+                <span class="tasting-bottles" id="wineProduction">1,800 bottles</span>
+              </div>
+
+              <p class="tasting-notes" id="wineNotes">
+                Translucent garnet in the glass. Wild Morello cherry, crushed violet, cedar bark, and a delicate umami-saline finish drawn from limestone subsoil. Aged 18 months in unlined clay amphorae and neutral Slavonian oak.
+              </p>
+
+              <div class="tasting-meta-grid">
+                <div class="meta-item">
+                  <span class="meta-label">Elevation</span>
+                  <span class="meta-value" id="wineElevation">420 m · South-East</span>
+                </div>
+                <div class="meta-item">
+                  <span class="meta-label">Vessel</span>
+                  <span class="meta-value" id="wineVessel">Impruneta Clay &amp; Oak</span>
+                </div>
+                <div class="meta-item">
+                  <span class="meta-label">Serve</span>
+                  <span class="meta-value" id="wineServe">16°C · Unfiltered</span>
+                </div>
+              </div>
+
+              <!-- Ultra-minimal Sensory Lines -->
+              <div class="sensory-bars">
+                <div class="sensory-row">
+                  <span>Mineral Tension</span>
+                  <div class="sensory-track"><div class="sensory-fill" id="barMineral" style="width: 86%"></div></div>
+                </div>
+                <div class="sensory-row">
+                  <span>Silky Tannin</span>
+                  <div class="sensory-track"><div class="sensory-fill" id="barTannin" style="width: 72%"></div></div>
+                </div>
+                <div class="sensory-row">
+                  <span>Aromatic Lift</span>
+                  <div class="sensory-track"><div class="sensory-fill" id="barAromatic" style="width: 88%"></div></div>
+                </div>
+              </div>
+
+              <div class="tasting-footer">
+                <span class="tasting-pairing" id="winePairing">
+                  <em>Hikaru pairs with:</em> Charcoal-grilled porcini &amp; dashi broth
+                </span>
+                <button class="btn-text-underline" data-open-modal="tasting" type="button">
+                  Taste at the Estate →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOMODACHI NIGHTS (DARK SANCTUARY SECTION) -->
+    <section class="section section--night" id="tomodachi-nights">
+      <div class="night-ambient-glow" aria-hidden="true"></div>
+
+      <div class="container">
+        <!-- Intro Header -->
+        <div class="night-header">
+          <div class="night-header-left reveal">
+            <div class="section-meta section-meta--light">
+              <span class="section-index">04</span>
+              <span class="section-label">Overnight Sanctuary</span>
+              <span class="section-kanji" lang="ja">友達の夜</span>
+            </div>
+
+            <h2 class="night-title">
+              Tomodachi <em>Nights</em>
+            </h2>
+            <p class="night-jp-subtitle" lang="ja">トスカーナの丘で過ごす、友達の夜</p>
+          </div>
+
+          <div class="night-header-right reveal" style="--delay: 120ms">
+            <p class="night-lead">
+              <em>Tomodachi</em> means friend. Hikaru believed a winery should never rush its guests back onto dark country roads after the final pour. Above our stone cellar, three minimalist guest rooms open onto the rolling Tuscan hills—made for slow evenings of candlelight, vinyl records, shared seasonal supper, and waking to valley mist.
+            </p>
+            <button class="btn-minimal btn-minimal--lantern" data-open-modal="stay" type="button">
+              Reserve a Tomodachi Night
+            </button>
+          </div>
+        </div>
+
+        <!-- Wide Atmospheric Supper Terrace Image -->
+        <figure class="night-panorama reveal">
+          <img
+            src="assets/images/tomodachi-night-table.jpg"
+            alt="Candlelit outdoor timber dining table with handmade Japanese lanterns overlooking rolling Tuscan hills at twilight for Tomodachi Nights"
+            loading="lazy"
+          />
+          <figcaption class="night-panorama-caption">
+            <span>The South Terrace at dusk — seasonal Tuscan-Japanese supper poured directly from the cellar</span>
+            <span lang="ja">夕暮れの食卓</span>
+          </figcaption>
+        </figure>
+
+        <!-- Evening-to-Dawn Rhythm -->
+        <div class="rhythm-strip reveal">
+          <div class="rhythm-step">
+            <span class="rhythm-time">18:00</span>
+            <h3 class="rhythm-name">Golden Hour Walk</h3>
+            <p>Arrive as light softens over the cypresses. A chilled glass of Kiri on the limestone veranda.</p>
+          </div>
+          <div class="rhythm-step">
+            <span class="rhythm-time">20:30</span>
+            <h3 class="rhythm-name">Long-Table Supper</h3>
+            <p>Handmade pasta, olive oil pressed on our hill, and Kyoto-inspired small plates by beeswax candlelight.</p>
+          </div>
+          <div class="rhythm-step">
+            <span class="rhythm-time">22:30</span>
+            <h3 class="rhythm-name">Vinyl &amp; Rare Pours</h3>
+            <p>Hikaru opens library magnums in the listening lounge while jazz and ambient records turn slowly.</p>
+          </div>
+          <div class="rhythm-step">
+            <span class="rhythm-time">07:30</span>
+            <h3 class="rhythm-name">Mist &amp; Morning Tea</h3>
+            <p>Wake to silent Tuscan fog drifting across the vines, with whisked Uji matcha and warm country bread.</p>
+          </div>
+        </div>
+
+        <!-- Interactive Guest Rooms Showcase -->
+        <div class="rooms-block">
+          <div class="rooms-header reveal">
+            <div>
+              <p class="rooms-eyebrow">THREE MINIMALIST ROOMS OVERLOOKING THE HILLS</p>
+              <h3 class="rooms-heading">Stay Among the Vines</h3>
+            </div>
+
+            <div class="room-tabs" role="tablist" aria-label="Tomodachi Nights Guest Rooms">
+              <button class="room-tab is-active" role="tab" aria-selected="true" data-room="tsuki" type="button">
+                <span class="room-tab-jp" lang="ja">月</span>
+                <span>01 · Tsuki</span>
+              </button>
+              <button class="room-tab" role="tab" aria-selected="false" data-room="kiri" type="button">
+                <span class="room-tab-jp" lang="ja">霧</span>
+                <span>02 · Kiri</span>
+              </button>
+              <button class="room-tab" role="tab" aria-selected="false" data-room="hinoki" type="button">
+                <span class="room-tab-jp" lang="ja">檜</span>
+                <span>03 · Hinoki</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="room-showcase">
+            <div class="room-visual reveal">
+              <img
+                id="roomImage"
+                src="assets/images/tomodachi-room-tsuki.jpg"
+                alt="Tsuki minimalist Japanese-Tuscan guest suite with low linen platform bed and warm floor lantern overlooking twilight Tuscan hills"
+                class="room-img"
+              />
+              <span class="room-vertical-label" lang="ja" id="roomVerticalJp">月・客室</span>
+            </div>
+
+            <div class="room-details reveal" style="--delay: 120ms" aria-live="polite">
+              <div class="room-title-row">
+                <h4 class="room-name" id="roomName">Tsuki — Moon Pavilion</h4>
+                <span class="room-size" id="roomSize">48 m² · 2 Guests</span>
+              </div>
+
+              <p class="room-description" id="roomDescription">
+                Positioned at the western edge of the estate, Tsuki frames an uninterrupted horizon of Val d’Orcia hills through pale timber glass doors. Rest on a low platform bed in undyed linen beneath lime-plaster walls warmed by a handmade washi floor lantern.
+              </p>
+
+              <ul class="room-features" id="roomFeatures">
+                <li>Private limestone terrace facing sunset cypress ridges</li>
+                <li>Low hinoki wood platform bed &amp; organic Italian linen</li>
+                <li>Curated vinyl corner &amp; complimentary cellar carafe</li>
+                <li>Includes Tomodachi evening supper &amp; morning breakfast</li>
+              </ul>
+
+              <div class="room-footer">
+                <div class="room-rate">
+                  <span class="rate-amount" id="roomRate">€460</span>
+                  <span class="rate-unit">/ night · dinner &amp; tasting included</span>
+                </div>
+                <button class="btn-minimal btn-minimal--light" id="roomBookBtn" data-open-modal="stay" data-room-select="Tsuki — Moon Pavilion" type="button">
+                  Book This Room
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT & LOCATION SECTION -->
+    <section class="section section--washi" id="visit">
+      <div class="container">
+        <div class="visit-grid">
+          <div class="visit-left reveal">
+            <div class="section-meta">
+              <span class="section-index">05</span>
+              <span class="section-label">Visit Budō</span>
+              <span class="section-kanji" lang="ja">訪問</span>
+            </div>
+
+            <h2 class="display-heading">
+              By quiet appointment, <em class="nowrap">year-round</em>.
+            </h2>
+
+            <p class="lead-copy">
+              To preserve the stillness of the hills and offer Hikaru’s undivided attention, we welcome a small number of guests each week for private cellar tastings and Tomodachi Nights stays.
+            </p>
+
+            <div class="visit-actions">
+              <button class="btn-minimal btn-minimal--dark" data-open-modal="tasting" type="button">
+                Book a Cellar Tasting
+              </button>
+              <button class="btn-minimal btn-minimal--outline" data-open-modal="stay" type="button">
+                Inquire for Tomodachi Nights
+              </button>
+            </div>
+          </div>
+
+          <div class="visit-right reveal" style="--delay: 140ms">
+            <dl class="visit-ledger">
+              <div class="ledger-row">
+                <dt>Location</dt>
+                <dd>
+                  Podere Budō, Strada Bianca di Pienza<br />
+                  53026 Val d’Orcia, Siena, Tuscany, Italy
+                </dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Cellar Tastings</dt>
+                <dd>
+                  Thursday – Sunday · 11:00 &amp; 15:30<br />
+                  4 vintages paired with seasonal small bites · €65 / guest
+                </dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Tomodachi Nights</dt>
+                <dd>
+                  Friday – Sunday check-in from 16:00<br />
+                  Private estate buyouts available for gatherings of up to 6 friends
+                </dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Correspondence</dt>
+                <dd>
+                  <a href="mailto:hikaru@budowinery.it" class="inline-link">hikaru@budowinery.it</a><br />
+                  +39 0578 748 219
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MINIMALIST ARCHITECTURAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-seal" lang="ja">葡萄</div>
+          <div>
+            <p class="footer-title">BUDŌ WINERY</p>
+            <p class="footer-tagline">Directed by Hikaru · Japanese Minimalism in the Tuscan Hills</p>
+          </div>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer">
+          <a href="#philosophy">Philosophy</a>
+          <a href="#hikaru">Hikaru</a>
+          <a href="#vintages">Vintages</a>
+          <a href="#tomodachi-nights">Tomodachi Nights</a>
+          <a href="#visit">Visit</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Budō Winery (葡萄). Val d’Orcia, Tuscany. Drink mindfully.</p>
+        <p lang="ja" class="footer-jp-signoff">静かな一杯を、トスカーナの丘より。</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- RESERVATION MODAL / DRAWER -->
+  <div class="modal-backdrop" id="reservationModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close reservation dialog">
+        <span aria-hidden="true">×</span>
+      </button>
+
+      <div class="modal-header">
+        <span class="modal-kanji" lang="ja">予約</span>
+        <h3 class="modal-title" id="modalTitle">Reserve Your Visit</h3>
+        <p class="modal-subtitle">Every request is read personally by Hikaru and our cellar host.</p>
+      </div>
+
+      <!-- Mode Switcher -->
+      <div class="modal-tabs" role="tablist">
+        <button class="modal-tab is-active" type="button" role="tab" aria-selected="true" data-modal-mode="tasting">
+          Cellar Tasting
+        </button>
+        <button class="modal-tab" type="button" role="tab" aria-selected="false" data-modal-mode="stay">
+          Tomodachi Nights
+        </button>
+      </div>
+
+      <form class="reservation-form" id="reservationForm" novalidate>
+        <input type="hidden" name="experience" id="experienceInput" value="Cellar Tasting" />
+
+        <div class="form-row form-row--two">
+          <label class="field">
+            <span>Full Name</span>
+            <input type="text" name="name" id="guestName" placeholder="Your name" required />
+          </label>
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" id="guestEmail" placeholder="you@example.com" required />
+          </label>
+        </div>
+
+        <div class="form-row form-row--two">
+          <label class="field">
+            <span>Preferred Date</span>
+            <input type="date" name="date" id="guestDate" required />
+          </label>
+          <label class="field">
+            <span>Guests</span>
+            <select name="guests" id="guestCount">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="6">6 Guests (Full Estate)</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="form-row" id="roomFieldWrapper" hidden>
+          <label class="field">
+            <span>Preferred Room</span>
+            <select name="room" id="roomSelect">
+              <option value="Tsuki — Moon Pavilion">01 · Tsuki — Moon Pavilion (€460/night)</option>
+              <option value="Kiri — Morning Mist Loft">02 · Kiri — Morning Mist Loft (€420/night)</option>
+              <option value="Hinoki — Cypress Bath Suite">03 · Hinoki — Cypress Bath Suite (€510/night)</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label class="field">
+            <span>Note for Hikaru (dietary notes, favorite wines, arrival time)</span>
+            <textarea name="notes" id="guestNotes" rows="3" placeholder="Tell us anything that will make your evening unhurried..."></textarea>
+          </label>
+        </div>
+
+        <p class="form-error" id="formError" role="alert" hidden></p>
+
+        <button class="btn-minimal btn-minimal--dark btn-full" type="submit">
+          Send Request to Budō
+        </button>
+      </form>
+
+      <!-- Serene Confirmation State -->
+      <div class="reservation-confirmation" id="reservationConfirmation" hidden>
+        <div class="confirmation-seal" lang="ja">葡萄</div>
+        <h4 class="confirmation-title">Thank you — we look forward to welcoming you.</h4>
+        <p class="confirmation-summary" id="confirmationSummary"></p>
+        <p class="confirmation-signoff">
+          Hikaru will reply personally within 24 hours to confirm your table and pour.
+        </p>
+        <button class="btn-minimal btn-minimal--outline" id="confirmationDoneBtn" type="button">
+          Return to Budō
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
